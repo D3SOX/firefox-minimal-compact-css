@@ -67,5 +67,9 @@ To do that, go to `about:config` and set
 
 ## Credits
 
-- Partially based on [ArcWTF](https://github.com/KiKaraage/ArcWTF)
+- Partially based on [ArcWTF](https://github.com/KiKaraage/ArcWTF). The icons in `icons/` come from ArcWTF and use its MIT license, see [LICENSE-ArcWTF](LICENSE-ArcWTF).
 - Uses CSS from [firefox-csshacks](https://github.com/MrOtherGuy/firefox-csshacks) and [CustomCSSForFx](https://github.com/Aris-t2/CustomCSSForFx)
+
+## License
+
+[GPL-3.0-or-later](LICENSE). The submodules keep their own licenses: CustomCSSforFx uses GPL-3.0 and firefox-csshacks uses MPL-2.0.
