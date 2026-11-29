@@ -1,8 +1,8 @@
 #root.root {
     --tabs-padding: 0px;
-    --tabs-title-line-height: 19px;
-    --tabs-title-padding-top: 9px;
-    --tabs-title-padding-bottom: 9px;
+    --tabs-title-line-height: 18px;
+    --tabs-title-padding-top: 7px;
+    --tabs-title-padding-bottom: 7px;
     --tabs-pinned-height: 44px;
     --tabs-margin: 4px;
     --tabs-indent: 18px;
@@ -122,14 +122,14 @@ body {
 
 .TabsPanel .new-tab-btn {
     margin: calc(var(--tabs-margin) * 0.5) 0;
-    --ntb-btn-height: 37px;
+    --ntb-btn-height: 32px;
 }
 
 .TabsPanel .new-tab-btn:not(.-custom) {
     justify-content: left;
-    padding-left: 9px;
+    padding-left: 6.5px;
     margin: calc(var(--tabs-margin) * 0.5) 0;
-    --ntb-btn-height: 37px;
+    --ntb-btn-height: 32px;
 }
 
 .TabsPanel .new-tab-btn:not(.-custom) >svg,
@@ -147,7 +147,7 @@ body {
     justify-content: left;
     content: "New Tab";
     font: var(--tabs-font);
-    padding-left: 26px;
+    padding-left: 23.5px;
     color: var(--nav-btn-fg);
     opacity: 40%;
 }
